@@ -22,6 +22,7 @@ required-version = ">=0.13.4"        # Addresses Critical CVE-2026-119327. <http
 constraint-dependencies = [
     "anyio>=4.14.2",                 # Addresses Critical CVE-2026-63374. <https://github.com/advisories/GHSA-82r6-8w77-94w6>
     "certifi>=2026.10.18",           # Addresses Critical CVE-2026-144304. <https://github.com/advisories/GHSA-6q48-6c7w-9gw2>
+    "cryptography>=46.0.7",          # Addresses Critical CVE-2026-39892. <https://osv.dev/vulnerability/PYSEC-2026-36>
     "django>=5.2.20",                # Addresses Critical CVE-2026-132092 on Django 5.2.x. <https://www.cve.org/CVERecord?id=CVE-2026-132092>
     "h11>=0.16.0",                   # Addresses Critical CVE-2025-43859. <https://github.com/advisories/GHSA-vqfr-h8mv-ghfj>
     "pymysql>=1.1.1",                # Addresses Critical CVE-2024-36039. <https://github.com/advisories/GHSA-v9hf-5j83-6xpp>
